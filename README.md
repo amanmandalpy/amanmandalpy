@@ -72,7 +72,7 @@ I enjoy solving backend engineering problems, designing database-driven applicat
 ### 🤝 Connect With Me
 
 - **GitHub:** [@amanmandalpy](https://github.com/amanmandalpy)
-- **LinkedIn:** [Connect with me]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/mandal-aman/))
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mandal-aman/)
 - **Email:** amanmandal1@gmail.com
 
 ---
