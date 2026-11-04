@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**amanmandalpy/amanmandalpy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aman Mandal 👋
 
-Here are some ideas to get you started:
+### Python Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Software Developer with 4.6 years
+of professional software development experience.
+
+I am focused on building backend applications
+using Python, Django, Django REST Framework
+and FastAPI.
+
+### Technical Skills
+
+- Python
+- Django & Django REST Framework
+- FastAPI
+- REST APIs
+- PostgreSQL
+- MySQL
+- Git & GitHub
+- Docker
+- AWS
+- Linux
+
+### Featured Projects
+
+1. SevaHub
+2. HRMS-Lite
+3. OrganicMart
+
+### Currently Learning
+
+- Advanced Django REST Framework
+- FastAPI
+- Docker & CI/CD
+- AWS Deployment
+
+### Contact
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- Email: YOUR_PROFESSIONAL_EMAIL
