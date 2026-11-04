@@ -1,42 +1,80 @@
-
 # Hi, I'm Aman Mandal 👋
 
-### Python Backend Developer
+### Python Backend Developer | Django | FastAPI | REST API Development
 
-I am a Software Developer with 4.6 years
-of professional software development experience.
+I build backend applications and RESTful APIs using Python and modern backend technologies. My focus is on developing clean, maintainable, scalable applications with well-structured code, efficient database management, and secure authentication.
 
-I am focused on building backend applications
-using Python, Django, Django REST Framework
-and FastAPI.
+I enjoy solving backend engineering problems, designing database-driven applications, and building practical software solutions.
 
-### Technical Skills
+---
 
-- Python
-- Django & Django REST Framework
+### 🛠️ Technical Skills
+
+**Languages**
+- Python, JavaScript, SQL
+
+**Backend Development**
+- Django
+- Django REST Framework
 - FastAPI
-- REST APIs
+- RESTful API Development
+- JWT Authentication
+
+**Databases**
 - PostgreSQL
 - MySQL
-- Git & GitHub
+
+**DevOps & Cloud**
 - Docker
 - AWS
 - Linux
+- Git & GitHub
+- CI/CD
 
-### Featured Projects
+**Development Practices**
+- Object-Oriented Programming (OOP)
+- Database Design
+- API Integration
+- Debugging & Testing
+- Clean Code
 
-1. SevaHub
-2. HRMS-Lite
-3. OrganicMart
+---
 
-### Currently Learning
+### 🚀 Featured Projects
 
-- Advanced Django REST Framework
-- FastAPI
-- Docker & CI/CD
-- AWS Deployment
+**1. SevaHub**
+- Backend application development using Django and Django REST Framework.
+- PostgreSQL database integration.
+- REST API development and authentication.
 
-### Contact
+**2. HRMS-Lite**
+- Human Resource Management System backend.
+- Django, Django REST Framework and PostgreSQL.
+- Modular application architecture.
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_PROFESSIONAL_EMAIL
+**3. OrganicMart**
+- E-commerce application development.
+- Product, user and order management.
+- Backend API and database integration.
+
+---
+
+### 📚 Currently Exploring
+
+- Advanced Django & FastAPI
+- Backend Architecture and Optimization
+- Docker & Containerization
+- CI/CD Automation
+- AWS Cloud Deployment
+
+---
+
+### 🤝 Connect With Me
+
+- **GitHub:** [@amanmandalpy](https://github.com/amanmandalpy)
+- **LinkedIn:** [Connect with me]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/mandal-aman/))
+- **Email:** amanmandal1@gmail.com
+
+---
+
+*Building reliable backend solutions, one commit at a time.*
