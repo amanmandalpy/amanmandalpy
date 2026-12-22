@@ -68,6 +68,14 @@ I enjoy solving backend engineering problems, designing database-driven applicat
 - AWS Cloud Deployment
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amanmandalpy/amanmandalpy/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amanmandalpy/amanmandalpy/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/amanmandalpy/amanmandalpy/output/github-contribution-grid-snake.svg">
+</picture>
+
+---
+
 
 ### 🤝 Connect With Me
 
