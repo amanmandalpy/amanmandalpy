@@ -8,54 +8,20 @@ I enjoy solving backend engineering problems, designing database-driven applicat
 
 ---
 
-### 🛠️ Technical Skills
-
-**Languages**
-- Python, JavaScript, SQL
-
-**Backend Development**
-- Django
-- Django REST Framework
-- FastAPI
-- RESTful API Development
-- JWT Authentication
-
-**Databases**
-- PostgreSQL
-- MySQL
-
-**DevOps & Cloud**
-- Docker
-- AWS
-- Linux
-- Git & GitHub
-- CI/CD
-
-**Development Practices**
-- Object-Oriented Programming (OOP)
-- Database Design
-- API Integration
-- Debugging & Testing
-- Clean Code
+Technical Skills
+- Languages: Python, JavaScript, SQL
+- Backend: Django, Django REST Framework
+- APIs: REST API, API Integration
+- Databases: PostgreSQL, MySQL
+- Cloud: AWS, GCP
+- Tools: Git, GitHub, Docker, Ansible, Linux
 
 ---
 
-### 🚀 Featured Projects
-
-**1. SevaHub**
-- Backend application development using Django and Django REST Framework.
-- PostgreSQL database integration.
-- REST API development and authentication.
-
-**2. HRMS-Lite**
-- Human Resource Management System backend.
-- Django, Django REST Framework and PostgreSQL.
-- Modular application architecture.
-
-**3. OrganicMart**
-- E-commerce application development.
-- Product, user and order management.
-- Backend API and database integration.
+- Featured Projects
+- HRMS Lite
+- OrganicMart
+- ShopSense AI
 
 ---
 
